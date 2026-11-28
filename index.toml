@@ -2,25 +2,25 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/aeinfinitybooster.pw.toml"
-hash = "ba7e470f540b978bb5b6ec8c1185fd575f12e48dfcad087eedbf647b19693fc5"
+hash = "c5ecfdff00c7a466ab85a8588b2f040cc76b9a83a5d36d59189c498176b4f81b"
 metafile = true
 
 [[files]]
 file = "mods/extended-ae.pw.toml"
-hash = "6f37f77317903b728b8c305399b299a17f2a93b8ef720e9a7555e29459a38cc0"
+hash = "df8d32cdf4a664ed3020b99befb777e141bf3f327c18f5d9aba3ee6bbb5afd71"
 metafile = true
 
 [[files]]
 file = "mods/glodium.pw.toml"
-hash = "d68cba629c4c6d3a05d71e64634b43c8d825c01c9781e43f9369c16810c5ffe9"
+hash = "445663ef4e9dbcd9c03b9e3b2216c19a51832914dd6888ef8158e7a5fa37814f"
 metafile = true
 
 [[files]]
 file = "mods/polymorph.pw.toml"
-hash = "7acf8d9c9a1bd2cd68910d43cbe1834f837e187cbc698e6928943d3f579979dc"
+hash = "0a623d8fc7f23e18e522abe56eb5cd2bf775ab1d48e90a9ab293b6ce89d7e78c"
 metafile = true
 
 [[files]]
 file = "mods/polymorphic-energistics.pw.toml"
-hash = "878e6aa2db86fedf4a7de5aa4a2683c912b789f2a51b72b5b772a5398987905a"
+hash = "14d20c2636c2bb02f565aa38b2a28f9c0913cb331adc6f2674531207203e9e87"
 metafile = true

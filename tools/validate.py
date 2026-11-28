@@ -15,6 +15,7 @@ for item in files:
     path=pathlib.PurePosixPath(item['file'])
     assert not path.is_absolute() and '..' not in path.parts
     assert path.parts[0]=='mods' and str(path).endswith('.pw.toml'),path
+    assert b'\r\n' not in (root/path).read_bytes(),f'{path}: use LF so Git preserves the indexed bytes'
     assert hashlib.new(item.get('hash-format',index['hash-format']),(root/path).read_bytes()).hexdigest()==item['hash'],path
     mod=tomllib.loads((root/path).read_text(encoding='utf-8'))
     assert mod['side'] in ('client','server','both')
