@@ -1,0 +1,6 @@
+README.md
+client/**
+tools/**
+.github/**
+.gitignore
+.gitattributes

@@ -1,0 +1,8 @@
+*.jar
+*.zip
+.packwiz-cache/
+.cache/
+packwiz-installer.json
+packwiz-installer-bootstrap.jar
+packwiz-installer.jar
+logs/
