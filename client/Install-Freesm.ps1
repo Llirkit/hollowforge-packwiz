@@ -1,6 +1,6 @@
 param(
     [string]$InstancePath = (Join-Path $env:APPDATA 'FreesmLauncher\instances\Hollowforge-0.9.0-beta'),
-    [string]$PackUrl = 'https://raw.githubusercontent.com/Llirkit/hollowforge-packwiz/main/pack.toml'
+    [string]$PackUrl = 'https://raw.githubusercontent.com/Llirkit/hollowforge-packwiz/refs/heads/main/pack.toml'
 )
 $ErrorActionPreference = 'Stop'
 if ($PackUrl -notmatch '^https://') { throw 'The pack URL must use HTTPS.' }

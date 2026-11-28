@@ -45,7 +45,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\Install-Freesm.ps1 -Instan
 В Freesm: **Изменить сборку → Настройки → Пользовательские команды → Команда перед запуском**:
 
 ```text
-"$INST_JAVA" -jar "$INST_MC_DIR/packwiz-installer-bootstrap.jar" https://raw.githubusercontent.com/Llirkit/hollowforge-packwiz/main/pack.toml
+"$INST_JAVA" -jar "$INST_MC_DIR/packwiz-installer-bootstrap.jar" https://raw.githubusercontent.com/Llirkit/hollowforge-packwiz/refs/heads/main/pack.toml
 ```
 
 Если раньше использовали AutoModpack, сначала верните файлы из `automodpack/client/active/` в папку Minecraft, сохранив изменённые локальные конфиги. Затем уберите JAR AutoModpack и его папку `automodpack` за пределы профиля. Windows-скрипт делает это автоматически.
