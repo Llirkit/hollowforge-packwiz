@@ -1,12 +1,12 @@
 name = "Hollowforge - Llirkit Addons"
 author = "Llirkit"
-version = "1.0.0"
+version = "1.1.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "f1d72051d9f6cf1dc42f189e7afbefb756083a98bb4ba34a159ac2642e800efd"
+hash = "8b6ff7847dd6caa5418a44e0efe5fc1c5c460093b1eb7b7d43762a6749898768"
 
 [versions]
 minecraft = "1.21.1"

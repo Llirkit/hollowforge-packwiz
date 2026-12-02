@@ -16,6 +16,21 @@ hash = "445663ef4e9dbcd9c03b9e3b2216c19a51832914dd6888ef8158e7a5fa37814f"
 metafile = true
 
 [[files]]
+file = "mods/gravestone-mod.pw.toml"
+hash = "0a28b583d78bef009f0c23df7ec663574692b6e7f3aeae04a6c69ea8bea3d8e2"
+metafile = true
+
+[[files]]
+file = "mods/inventory-profiles-next.pw.toml"
+hash = "b631186f87c45a08f213d356820a3756f388f1a5e2238a5a76cef7ffe38ee13b"
+metafile = true
+
+[[files]]
+file = "mods/libipn.pw.toml"
+hash = "c6255f8dd869f1ac0d01f8015f46a8116f8654a11a5bce02a99f7696d27c8da6"
+metafile = true
+
+[[files]]
 file = "mods/polymorph.pw.toml"
 hash = "0a623d8fc7f23e18e522abe56eb5cd2bf775ab1d48e90a9ab293b6ce89d7e78c"
 metafile = true
