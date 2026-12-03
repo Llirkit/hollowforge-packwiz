@@ -6,6 +6,11 @@ hash = "c5ecfdff00c7a466ab85a8588b2f040cc76b9a83a5d36d59189c498176b4f81b"
 metafile = true
 
 [[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "b4911286fbf7d850680364187456735b9e9a39daaa589a32671e797471f6b0a3"
+metafile = true
+
+[[files]]
 file = "mods/extended-ae.pw.toml"
 hash = "df8d32cdf4a664ed3020b99befb777e141bf3f327c18f5d9aba3ee6bbb5afd71"
 metafile = true
