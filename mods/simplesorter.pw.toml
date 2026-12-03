@@ -1,0 +1,12 @@
+name = "SimpleSorter"
+filename = "SimpleSorter-neoforge-mc1.21.1-1.4.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/6wsMHmuq/versions/bT2PcnmL/SimpleSorter-neoforge-mc1.21.1-1.4.0.jar"
+hash-format = "sha512"
+hash = "801b43c24f0807969e4ef0b1239cdb97dd8047df168c01bede1194f6e75d8754f16e22f81cc2ece222aeb7aca0e2501de1a432d9d3de52e99a59f487546e31c3"
+
+[update.modrinth]
+mod-id = "6wsMHmuq"
+version = "bT2PcnmL"
