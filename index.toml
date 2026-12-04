@@ -44,3 +44,8 @@ metafile = true
 file = "mods/sophisticated-storage.pw.toml"
 hash = "843c2d8921e587142ca3f0b9a04d6ca45a954eaa1fdb3a5a0191fa4c01fbd386"
 metafile = true
+
+[[files]]
+file = "mods/storage-drawers.pw.toml"
+hash = "2e5b3f4365cda92b956f6eb0205af12c5573fc49be54475cda80c7c114a32f3e"
+metafile = true
