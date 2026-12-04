@@ -39,3 +39,8 @@ metafile = true
 file = "mods/simplesorter.pw.toml"
 hash = "5ef31d5c61b445f36ba5641838bdd18b441ce6c0f897ce978adb0165ddbd7d99"
 metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage.pw.toml"
+hash = "843c2d8921e587142ca3f0b9a04d6ca45a954eaa1fdb3a5a0191fa4c01fbd386"
+metafile = true
